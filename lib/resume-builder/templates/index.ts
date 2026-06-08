@@ -6,3 +6,4 @@ export type { ParseResult, ResumeTemplate, SectionKey } from "./types";
 
 // Side-effect imports — each module calls registerTemplate at top level.
 import "./classic-v2";
+import "./jakes-resume";
